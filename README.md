@@ -1,5 +1,5 @@
 # Ommivore
-Source code for the ommivore bot, Will always be the version behind what is currently running, V2.4 is currently live, so the remains of V2.9.1 (this branch) will be all thats here. V3.0.12 alpha  
+Source code for the ommivore bot, Will always be the version behind what is currently running, V2.9.1 is currently live, however it will no-longer be maintained. so the remains of V2.9.1 (this branch) will be all thats here. V3.0.12 alpha  
 
 Pollinations is this company:  
 https://pollinations.ai/  

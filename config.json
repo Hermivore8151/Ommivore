@@ -1,9 +1,43 @@
 {
-  "Bot": "bot token",
-  "Alts": ["scanning tokens"],
-  "Bloxlink": "bloxlink token",
-  "RoVer": "rover token",
-  "Rcon": "rcon pswd",
-  "Pollinations_Referral": "polli ref",
-  "Pollinations_Token": "polli tok"
+  "tokens": {
+    "bot": "",
+    "alts": {
+      "ids": [],
+      "tokens": [
+      ]
+    },
+    "bloxlink": "",
+    "rover": "",
+    "rcon": "",
+    "pollinations": "",
+    "webserver": {
+      "tapo": "",
+      "rcon": "",
+      "cdn": ""
+    }
+  },
+
+  "minecraft": {
+    "bedrock": {
+      "ip": "",
+      "port": ""
+    },
+    "java": {
+      "ip": "",
+      "port": "",
+      "rcon": 0
+    },
+    "modded": {
+      "ip": "",
+      "version": "",
+      "rcon": 0
+    }
+  },
+
+  "webserver": {
+    "ip": "",
+    "port": ""
+  },
+
+  "pollinations_referral": ""
 }

@@ -1,0 +1,62 @@
+{
+    "admin": {
+        "one": "the admin command is used for higher level perms and managing the bot, along with debugging\nPermissions:\n- `1`: Bypass restrictions and unlock the `servers` command\n- `2`: Bypass restrictions, use `eval` with network, be able to use internal moderation commands\n- `3`: Complete control and unlock the `exec` command\nYour permission level: `ISADMIN`",
+        "two": "- `#admin ban/unban [user] [command]` [lvl 2]command allows you to ban a user from a command\n- `#admin admin[userid][level]` [lvl 3] Allows for adding other people as admin\n- `#admin scan [user]` [lvl 2] Gives a user permission to use the #servers command\n- `#admin sync` [lvl 3] Syncs all slash commands globally\n- `#admin restart` [lvl 3] Restarts the bot, allowing for all codebase changes to update.\n- `#admin reload` [lvl 3] Reloads all of the bots cogs and main subroutines, Does not reload utilities etc.\n- `#admin database [userid] [value]` [lvl 1] The value can be any database value, or all to dump all values for the user       \n- `#admin database_w [userid] [value_value2]` [lvl 3] Write a value to database.\n    > Sorry for the horrendous formatting of this, basically:\n    > `value` is the database value to write to, and `value2` is what you want to change the value to\n    > You're probably better off using exec\n- `#exec [code]` [lvl 3] Runs the code in the bot namespace.\n- `#servers [user] [scan mode` [lvl 0] Allows you to scan a user for exploiting servers, run `#help servers` for more information",
+        "three": "The commands available for bans are: \n`COMMANDOUT`"
+    },
+
+    "help": {
+        "commands": {
+            "8ball": "Command is formatted: `#8ball [Question]`\n\nThe command responds to your question using 8ball.",
+            "askai": "Command is formatted: `#askai [Prompt]`\n\nThe command sends a request to GPT-4o by default, it supports processing images with certain models.\n\nThe command can also be formatted: `#askai [MODEL] [Prompt]`.",
+            "ban": "Command is formatted: `#ban [user] [duration] [reason]`\n\nThe command bans a user for the specified duration, or forever if none is provided.\n\nDuration and reason is optional.",
+            "cat": "Command is formatted: `#cat [provider] [quote]`\n\nQuote and provider are optional. Using a quote will always use cataas as the provider.\nThe command just returns an image of a cat (or sometimes a gif)\nAvailable providers are: `cataas`, `thecatapi`, `http (httpcat)`",
+            "coinflip": "Command is formatted: `#coinflip`\n\nThe command just flips a coin, and returns heads or tails.",
+            "colour": "Command is formatted `#colour [format] [data]`\n\nThis command simply shows the provided colour, or if none is provided it shows a random colour.\nIt supports hex, rgb, hsv\nIf format isnt provided, it tries to automatically detect.",
+            "eval": "Command is formatted `#eval [code]` OR `#evaluate [code]`\n\nThis command runs the provided code in its own docker container.\nSupports python ONLY.",
+            "explode": "Command is formatted `#eval [code]` OR `#evaluate [code]`\n\nThis command runs the provided code in its own docker container.\nSupports python ONLY.",
+            "delwarn": "Command is formatted `#delwarn [Warn ID]`\n\nThe command deletes the warn correlating to that ID.\n\nTo see warn IDs for a specific user, you can run `#warns [UserID]`",
+            "image": "Command is formatted: `#explode [User]`\n\nThe command explodes the target user (or you, if you forget to pass the bomb?).",
+            "info": "Command is formatted: `#info [User]`\n\nThe command shows simple information about you, the bot and its server, such as ping, uptime, and server resource usage.",
+            "ipinfo": "Command is formatted: `#iplookup [IP.ADDRESS.HERE.X]`\n\nThe command queries the information of an IPV4 IP.\n\nThe command can also be formatted as `#IP [IP.ADDRESS.HERE.X]`",
+            "kick": "The command is formatted: `#kick [user] [reason]`\n\nThe command kicks a user, with an optional reason",
+            "minecraft": "Command is formatted: `#minecraft`\n\nThe command provides information on the minecraft server that is associated with this bot.",
+            "mute": "Command is formatted: `#mute [user] [duration] [reason]`\n\nThe command mutes a user for the desired time, or 14 days if none is provided. \n\nBoth time and reason is optional, Mute period is capped to 14 days.",
+            "purge": "Command is formatted: `#purge [amount] [user]`\n\nThe command purges the desired amount of messages\n\nUser is optional, it only purges up to the last 14 days.",
+            "quote": "Command is formatted: `#quote` \n\nThe command quotes the user that you replied to.",
+            "rps": "command is formatted: `#rockpaperscissors [User]` OR `#rps [User]`\n\nThe game starts a game instance of rock-paper-scissors against the bot, the bot is random and not rigged, stop complaining that its rigged, you're just bad",
+            "server": "command is formatted: `#server [Command][Value][User]`\n\nThe command is used for managing the server config, run #server on its own for more info.",
+            "servers": "command is formatted: `#servers [User] [Data mode]`\n\nThe command checks if a user is in a cheating server\nThe datamodes supported are: `0` (Alias), `1` (Name + ID), `2` (Alias + ID), `3` (Alias + Name)\nUser is optional, not proving a user, or mentioning yourself will list all available servers\nthis command require special access. you will most likely never be given access.",
+            "sleep": "command is formatted: `#sleep`\n\nThe command mutes you for the amount of time you ask for to 'put you to sleep'",
+            "softban": "command is formatted `#softban [User] [Reason]`\n\nThe command bans and then unbans a user, effectively kicking the user and deleting the last 7 days of their messages\n\nThe reason is optional.",
+            "spin": "command is formatted: `#spin [User]` OR `#rotate [User]`\n\nThe command just spins the users profile around and returns it as a gif",
+            "tictactoe": "command is formatted: `#tictactoe [User]` OR `#ttt [User]`\n\nThe game starts a game instance of tic-tac-toe against a player\nOr, alternatively, if you ping the bot, you can play against the bot itself!",
+            "textart": "command is formatted: `#textart [Text]`\n\nTurns basic text into ASCII art\n\nThe command can also be formatted `#textart [Font] [Text]",
+            "tts": "command is formatted: `#tts [Text]`\n\nThe command reads the text aloud in the current voice channel you are in",
+            "unmute": "Command is formatted: `#unmute [user]`\n\nThe command unmutes a previously muted user.",
+            "unban": "The command is formatted: `#unban [user]`\n\nThe command unbans a previously banned user.",
+            "uwuify": "command is formatted: `#uwuify [Text]`\n\nTurns basic text into uw-ified text... why....",
+            "warn": "The command is formatted: `#warn [user] [reason]`\n\nThe command warns a user for the provided reason",
+            "overriden": "user, askai and admin are overriden internally, see the other json keys"
+        },
+        "base": "This is a chatbot owned by <@559811983512305693>\n\nThe bot has 2 prefixes, `#` and `~`.\nIt also responds to being mentioned: <@1292910367705403393> `[Command]`\n\nIf you need more indepth information, run `#help`, or `#help [Command`\n\nIf you want to suggest anything, or require support, join the [**support server**](https://discord.gg/7AY23zTMn7)",
+        "list": "- `8ball` Uses 8ball to answer a question\n- `askai` - Uses your preffered AI model to reply to a prompt\n- `ban` - Bans a user from the server with a reason\n- `cat` - Provides a cat\n- `coinflip` - Flips a coin\n- `colour` - Shows the provided colour\n- `delwarn` - Removes a warn from a user\n- `evaluate` - Executes the provided python code\n- `explode` - Explodes an image (or a user)\n- `help` - Shows this prompt\n- `image` - Generates an image from a prompt\n- `info` - Shows generic info about the you, the bot and server\n- `iplookup` - Looks up the information of a public IPV4 Address\n- `kick` - Kicks a user from a server with an optional reason\n- `minecraft` - Sends information about the minecraft server hosted with ommivore\n- `mute` - Mutes a user for the specified duration with an optional reason\n- `purge` - Purges X amount of messages, with user support\n- `quote` - Quotes a user that you reply to\n- `rockpaperscissors` - Allows you to challenge the bot to rock paper scissors\n- `server` - Settings for server administrators to configure the bot\n- `sleep` - Puts you to sleep\n- `spin` - Spins an image (or a user) right round\n- `tictactoe` - Allows you to challenge someone to a tictactoe match\n- `textart` - Creates an ASCII text art from a text input\n- `tts` - Makes ommivore read text aloud in the voice channel you are in\n- `unmute` - Unmutes a previously muted user\n- `unban` - Unbans a previously banned user\n- `user` - Allows for configuration of some user settings\n- `uwuify` - Uwu-ifies text... just why...\n- `warn` - Logs a warn on the provided user"
+    },
+    "minecraft": {
+        "text1": "**Modded - 1.21.1:**\nServer IP is:`MINECRAFTIP`\n\nThis is a modded server running FTB Evolution\nVersion `LATEST`\n\nDownload: \n[**Download URL**](https://www.curseforge.com/minecraft/modpacks/ftb-evolution)\n\nOnline World Map: \n[**Page Link**](https://moddedmap.hermivore.xyz)",
+        "text2": "Players Online: `PLAYERCOUNT`\n    > `PLAYERLIST`\nTPS: `TPS_VAL`\nRegion: `UK`",
+        "text3": "**Vanilla:**\nServer IPs: \n**BEDROCK [LATEST]**: `VANILLABEDROCK`\n**JAVA [LATEST]**: `VANILLAJAVA`\n\nThis server uses pumpkinMC, so expect bugs and missing features.\n\nOnline world map:\n`waiting on an update`",
+        "text4": "Players Online: `PLAYERCOUNT`\n    > `PLAYERLIST`\nTPS: `TPS_VAL`\nRegion: `UK`",
+        "text5": "if the server seems to be broken / lagging severely or you are having issues, fire <@559811983512305693> (@hermivore) a dm!\nYou can ask for support in the bots official [**support server**](https://discord.gg/7AY23zTMn7)"
+    },
+    "server": {
+        "text1": "the server command is used for changing basic server settings",
+        "text2": "- `#server ban/unban [command][user]` command allows you to ban a user from a command\n- `#server disable/enable [command]` allows you to disable or enable specific commands\n    > Disabled: `DISABLEDCOMMANDS`\n\n- `#server channel [channel]` allows you to set the channel for the bot to work in, set to zero to allow for all\n    > Channel: CHANNEL\n\n- `#server ai responsive [chance]` allows you to set a chance for the chance that the AI responds randomly to messages sent.\n    > Chance: `RANDOMAI%`\n\n- `#server easteregg [feature] [value]` allows you to configure values, the feature MUST be formatted like `feature_value` with an underscore\n    > Enabled: `EASTEREGG`",
+        "text3": "- `disable`/`enable` : Disabled or enables eastereggs\n- `cat` : accepts a value of 0-100 (for % chance), e.g cat 0.01 for a 0.01% chance\n    > Currently: `CATCHANCE%`\n\n- `seal` : accepts a value of 0-100 (for % chance), e.g seal 0.01 for a 0.01% chance\n    > Currently: `SEALCHANCE%`",
+        "text4": "The commands available for bans and disabling are: \n`COMMANDLIST`"
+    },
+    "user": {
+        "text1": "The User command allows you to configure elements of the bot when you interact with it",
+        "text2": "The command is formatted `#USER [Command][Option 1][Option 2][Option 3]`\nNot all commands will use all the options.\nHere are all of the available commands:\n- `#USER AI MODEL [MODEL]` allows you to set your default AI model\n    > Your current model is `AIMODEL`\n- `#USER AI CLEAR` Clears your AIs memory.\n- `#USER AI RESPONSIVE` Toggles the responsive state (If it should respond it you reply to the bot)\n    > Your current state is `AIRESPONSIVE`\n - `#USER QUEUE R G B` Allows you to queue a colour for the bots profile."
+    }
+}
